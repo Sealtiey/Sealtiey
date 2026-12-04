@@ -1,12 +1,12 @@
 ## Olá! Eu sou a Sealtiey Menegassi 👋
 
-**Analista de QA Júnior** · testes web e de API · SQL · automação com Playwright · Scrum (SFC)
+**Analista de QA** · testes web e de API · SQL · automação com Playwright · Scrum (SFC)
 
-QA com formação prática pela Mate Academy. Escrevo planos e casos de teste, executo testes em web e API, consulto dados com SQL e documento bugs com clareza. Antes, atuei 5 anos como Tech Recruiter contratando times de tecnologia, inclusive QAs, e conheço por dentro o que um time de produto espera de quem testa.
+Escrevo planos e casos de teste, executo testes em web e API, consulto dados com SQL e documento bugs com clareza. Antes, atuei 5 anos como Tech Recruiter contratando times de tecnologia, inclusive QAs, e conheço por dentro o que um time de produto espera de quem testa.
 
 ### 🧪 Experiência e projetos
 
-- **GestorJit (produto real, voluntária):** sistema web em produção para gestão de academias. Equipe de 3 QAs, suíte de 185 casos de teste no TestRail (autenticação, permissões por perfil, financeiro e fluxos ponta a ponta) e bugs reportados no Jira, entre eles uma falha de segurança no login
+- **GestorJit (produto real, voluntária):** sistema web em produção para gestão de academias. Equipe de 3 QAs. Participei da criação da suíte de 188 casos de teste no TestRail (autenticação, permissões por perfil, financeiro e fluxos ponta a ponta) e, na 1ª rodada, executei 137 casos, reportei 20 bugs no Jira (6 de prioridade alta) e sugeri 6 melhorias
 - **Huntd (web e mobile):** ciclo completo de testes, com plano de teste, RTM, matriz de permissões, 155 casos de teste no TestRail, 8 bugs no Jira e relatório final
 - **Conduit (web e API):** coleção no Postman com 44 requisições e 157 verificações automáticas, cenários negativos, valor-limite e permissões (401 e 403), e consultas SQL com JOIN
 - **Investigação de bugs:** de um erro 500 na tela até a causa no banco de dados
